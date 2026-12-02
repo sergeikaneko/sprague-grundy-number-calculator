@@ -1,0 +1,17 @@
+{
+  "name": "sprague-grundy-number-calculator",
+  "version": "0.1.0",
+  "description": "Finds the mex of option values to get the Grundy number of a game position.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
